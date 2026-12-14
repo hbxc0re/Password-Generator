@@ -1,6 +1,6 @@
 # Password Generator (macOS)
 
-<img width="1002" height="843" alt="Screen Shot 2026-12-13 at 11 02 56 PM" src="https://github.com/user-attachments/assets/133139ba-8782-49bf-8c31-9d66d015a19a" />
+<img width="800" height="643" alt="Screen Shot 2026-12-13 at 11 02 56 PM" src="https://github.com/user-attachments/assets/133139ba-8782-49bf-8c31-9d66d015a19a" />
 
 A native macOS password generator app built with SwiftUI and powered by [`github.com/sethvargo/go-password`](https://github.com/sethvargo/go-password) compiled directly via Go `c-archive` into the application binary.
 
