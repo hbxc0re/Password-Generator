@@ -1,0 +1,4 @@
+module CGoPassword {
+    header "libgopassword.h"
+    export *
+}
